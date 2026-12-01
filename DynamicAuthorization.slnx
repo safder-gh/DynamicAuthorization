@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="DynamicAuthorization.Application/DynamicAuthorization.Application.csproj" />
+  <Project Path="DynamicAuthorization.Domain/DynamicAuthorization.Domain.csproj" />
+  <Project Path="DynamicAuthorization.Infrastructure/DynamicAuthorization.Infrastructure.csproj" />
+  <Project Path="DynamicAuthorization/DynamicAuthorization.csproj" />
+</Solution>
