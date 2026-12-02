@@ -7,7 +7,6 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\DynamicAuthorization.Infrastructure\DynamicAuthorization.Infrastructure.csproj" />
+    <ProjectReference Include="..\DynamicAuthorization.Domain\DynamicAuthorization.Domain.csproj" />
   </ItemGroup>
-
 </Project>
